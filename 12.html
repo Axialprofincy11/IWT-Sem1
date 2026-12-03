@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Experiment 12 - Student Profile (Selectors)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Student Profile</h1>
+
+<div id="profile" class="card">
+  <img src="https://picsum.photos/120" alt="Student photo" class="photo">
+  <h2>Aakarsh</h2>
+  <p class="intro">B.E. CSE student at <span class="highlight">Chitkara University</span>.</p>
+  <p>Interested in web development and design.</p>
+  <a href="https://github.com" target="_blank">My GitHub</a>
+  <input type="text" value="Skill: HTML5" disabled>
+  <input type="text" value="Skill: CSS3">
+</div>
+
+<div class="card special">
+  <h2>Skills</h2>
+  <ul>
+    <li>HTML5</li>
+    <li class="important">CSS3</li>
+    <li id="js">JavaScript</li>
+  </ul>
+  <!-- Specificity test: this paragraph matches 3 rules; see style.css -->
+  <p id="spec" class="note">Which colour will I be? (Specificity demo)</p>
+</div>
+
+<div class="inherit">
+  <p>Inheritance: this text gets the colour and font from its parent div.</p>
+  <p class="no-inherit">This paragraph overrides the inherited colour.</p>
+</div>
+</body>
+</html>

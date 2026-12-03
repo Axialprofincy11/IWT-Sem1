@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 9 - Student Portal (UI/UX)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Chitkara Student Portal</h1>
+  <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home">
+    <h2>Welcome, Student</h2>
+    <p>Check your courses, submit feedback and contact the department from one place.</p>
+    <a href="#courses" class="btn">View Courses</a>
+    <a href="#feedback" class="btn btn-outline">Give Feedback</a>
+  </section>
+
+  <section id="courses">
+    <h2>My Courses</h2>
+    <div class="grid">
+      <div class="box"><h3>IWT</h3><p>Internet &amp; Web Technology</p></div>
+      <div class="box"><h3>DBMS</h3><p>Database Management</p></div>
+      <div class="box"><h3>OS</h3><p>Operating Systems</p></div>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <h2>Feedback Form</h2>
+    <form id="feedbackForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" required placeholder="Enter your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" required placeholder="you@example.com">
+
+      <label for="msg">Message</label>
+      <textarea id="msg" rows="4" required placeholder="Write your feedback"></textarea>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+    <p id="message" class="hidden"></p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: support@chitkara.edu.in | Phone: 0175-0000000</p>
+  </section>
+</main>
+
+<footer><p>&copy; 2026 Chitkara University. All rights reserved.</p></footer>
+
+<script>
+document.getElementById("feedbackForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var m = document.getElementById("message");
+  m.textContent = "Thank you! Your feedback has been submitted successfully.";
+  m.className = "success";
+  this.reset();
+});
+</script>
+</body>
+</html>

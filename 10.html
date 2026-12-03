@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Experiment 10 - Accessible Student Webpage</title>
+<style>
+  body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; color: #111; background: #fff; }
+  .skip-link { position: absolute; left: -999px; background: #000; color: #fff; padding: 8px; }
+  .skip-link:focus { left: 10px; top: 10px; }
+  header, footer { background: #0d47a1; color: #fff; padding: 15px 25px; }
+  nav ul { list-style: none; padding: 0; display: flex; gap: 15px; flex-wrap: wrap; }
+  nav a { color: #fff; padding: 6px 10px; }
+  a:focus, button:focus, input:focus, select:focus, textarea:focus { outline: 3px solid #ffbf00; outline-offset: 2px; }
+  main { max-width: 800px; margin: auto; padding: 20px; }
+  img { max-width: 100%; height: auto; }
+  fieldset { border: 1px solid #555; margin: 15px 0; padding: 10px 15px; }
+  label { display: block; margin-top: 10px; font-weight: bold; }
+  input[type=text], input[type=email], select, textarea { width: 100%; padding: 8px; font-size: 1rem; border: 1px solid #444; }
+  button { background: #0d47a1; color: #fff; padding: 10px 20px; font-size: 1rem; border: 0; cursor: pointer; }
+  .hint { font-weight: normal; font-size: .9rem; color: #333; }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header>
+  <h1>Student Portal</h1>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="about" aria-labelledby="about-h">
+    <h2 id="about-h">About the College</h2>
+    <figure>
+      <img src="https://www.chitkara.edu.in/tec/assets/img/about/1.jpg" alt="Students walking across the college campus lawn">
+      <figcaption>Our college campus</figcaption>
+    </figure>
+    <p>This page uses semantic elements, labels, alt text and keyboard-friendly controls.</p>
+  </section>
+
+  <section id="register" aria-labelledby="reg-h">
+    <h2 id="reg-h">Registration Form</h2>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Personal Details</legend>
+        <label for="fname">Full name <span aria-hidden="true">*</span></label>
+        <input type="text" id="fname" name="fname" required aria-required="true" autocomplete="name">
+
+        <label for="mail">Email <span class="hint">(example: name@mail.com)</span></label>
+        <input type="email" id="mail" name="mail" required aria-describedby="mailhelp" autocomplete="email">
+        <small id="mailhelp" class="hint">We will never share your email.</small>
+      </fieldset>
+
+      <fieldset>
+        <legend>Gender</legend>
+        <input type="radio" id="m" name="g" value="m"><label for="m" style="display:inline">Male</label>
+        <input type="radio" id="f" name="g" value="f"><label for="f" style="display:inline">Female</label>
+        <input type="radio" id="o" name="g" value="o"><label for="o" style="display:inline">Other</label>
+      </fieldset>
+
+      <label for="course">Course</label>
+      <select id="course" name="course">
+        <option>B.E. CSE</option><option>BCA</option><option>MBA</option>
+      </select>
+
+      <label for="note">Comments</label>
+      <textarea id="note" rows="3"></textarea>
+
+      <p><button type="submit">Register</button></p>
+    </form>
+  </section>
+</main>
+
+<footer id="contact">
+  <address>Contact: <a href="mailto:info@college.edu" style="color:#fff">info@college.edu</a></address>
+</footer>
+</body>
+</html>

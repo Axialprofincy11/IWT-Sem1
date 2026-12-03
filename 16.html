@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Experiment 16 - Pseudo-classes and Pseudo-elements</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Pseudo-classes &amp; Pseudo-elements</h1>
+
+<h2>Links and Buttons</h2>
+<a href="#" class="link">Hover / focus / click me</a>
+<button class="btn">Hover me</button>
+
+<h2>List (nth-child, first-child, last-child)</h2>
+<ul class="list">
+  <li>Item one</li><li>Item two</li><li>Item three</li><li>Item four</li><li>Item five</li>
+</ul>
+
+<h2>Form (:focus, :checked, :disabled)</h2>
+<form>
+  <input type="text" placeholder="Click to focus"><br><br>
+  <input type="checkbox" id="c"><label for="c">Check me</label><br><br>
+  <input type="text" value="Disabled" disabled>
+</form>
+
+<h2>Pseudo-elements</h2>
+<p class="first">The first letter and first line of this paragraph are styled with ::first-letter and ::first-line. The rest of the text stays normal so you can see the difference clearly.</p>
+<p class="quote">Education is the most powerful weapon</p>
+<p class="required">Name</p>
+<p class="badge">New Course</p>
+<p class="select-demo">Select this text to see ::selection.</p>
+</body>
+</html>

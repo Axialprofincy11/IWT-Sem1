@@ -1,0 +1,10 @@
+h1 { color: #1a237e; text-align: center; font-family: Arial, sans-serif; }
+.external { color: #2e7d32; font-size: 1.2em; font-style: italic; }
+.units p { margin: 6px 0; padding: 8px; color: #fff; }
+#px { width: 300px; background: #e53935; }
+#percent { width: 50%; background: #8e24aa; }
+#em { font-size: 1.5em; background: #1e88e5; }
+#rem { font-size: 1.2rem; background: #00897b; }
+#vw { width: 40vw; background: #f4511e; }
+.type { font-family: "Trebuchet MS", sans-serif; font-style: italic; text-decoration: underline;
+        text-shadow: 2px 2px 4px #999; letter-spacing: 1px; word-spacing: 4px; text-indent: 30px; }

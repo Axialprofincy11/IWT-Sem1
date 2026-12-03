@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal</title>
+</head>
+<body>
+    <main class="container">
+        <h1>Student Registration Portal</h1>
+        <p class="intro">Complete the form below to register for the college program.</p>
+
+        <form action="#" method="post">
+            <div class="form-row">
+                <div>
+                    <label for="first-name">First name</label>
+                    <input type="text" id="first-name" name="first_name" autocomplete="given-name" minlength="2" maxlength="50" pattern="^[A-Za-zÀ-ÖØ-öø-ÿ' -]{2,50}$" required>
+                </div>
+                <div>
+                    <label for="last-name">Last name</label>
+                    <input type="text" id="last-name" name="last_name" autocomplete="family-name" minlength="2" maxlength="50" pattern="^[A-Za-zÀ-ÖØ-öø-ÿ' -]{2,50}$" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div>
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" maxlength="254" pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$" required>
+                </div>
+                <div>
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" minlength="7" maxlength="20" pattern="[0-9+()\-\s]{7,20}">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div>
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" autocomplete="username" minlength="3" maxlength="30" pattern="^[A-Za-z0-9_.-]{3,30}$" required>
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" autocomplete="new-password" minlength="8" maxlength="128" pattern="(?=.*[A-Za-z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,128}" required>
+                </div>
+            </div>
+
+            <fieldset class="option-group">
+                <legend>Gender</legend>
+                <label><input type="radio" name="gender" value="male" required> Male</label>
+                <label><input type="radio" name="gender" value="female" required> Female</label>
+                <label><input type="radio" name="gender" value="other" required> Other</label>
+            </fieldset>
+
+            <div class="form-row">
+                <div>
+                    <label for="program">Program</label>
+                    <select id="program" name="program" required>
+                        <option value="">Select a program</option>
+                        <option value="bca">BCA</option>
+                        <option value="btech">B.Tech</option>
+                        <option value="bcom">B.Com</option>
+                        <option value="bsc">B.Sc.</option>
+                        <option value="mba">MBA</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="year">Academic year</label>
+                    <input type="number" id="year" name="year" min="1" max="4" step="1" required>
+                </div>
+            </div>
+
+            <fieldset class="option-group">
+                <legend>Subjects of interest</legend>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="subjects" value="computer_science"> Computer Science</label>
+                    <label><input type="checkbox" name="subjects" value="engineering"> Engineering</label>
+                    <label><input type="checkbox" name="subjects" value="business"> Business</label>
+                    <label><input type="checkbox" name="subjects" value="design"> Design</label>
+                </div>
+            </fieldset>
+
+            <div>
+                <label for="address">Address</label>
+                <textarea id="address" name="address" minlength="10" maxlength="300" placeholder="Enter your permanent address" required></textarea>
+            </div>
+
+            <div class="buttons">
+                <button class="submit" type="submit">Register</button>
+                <button class="reset" type="reset">Clear Form</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>

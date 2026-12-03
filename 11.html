@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Experiment 11 - Inline, Internal and External CSS</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { background-color: #f0f4f8; font-family: Georgia, serif; }
+  h2 { color: rgb(0, 102, 153); text-transform: uppercase; letter-spacing: 2px; }
+  p.internal { font-size: 18px; line-height: 1.8; text-align: justify; }
+</style>
+</head>
+<body>
+<h1>CSS Demonstration</h1>
+
+
+<p style="color: crimson; font-size: 22px; font-weight: bold;">This paragraph uses INLINE CSS.</p>
+
+<h2>Internal CSS</h2>
+<p class="internal">This paragraph is styled by the INTERNAL style block. It shows font-size in px, line-height and text alignment.</p>
+
+<h2>External CSS</h2>
+<p class="external">This paragraph is styled by the EXTERNAL style.css file. It uses em units and a hex colour.</p>
+
+<h3>Units and Colours</h3>
+<div class="units">
+  <p id="px">Width 300px</p>
+  <p id="percent">Width 50%</p>
+  <p id="em">Font-size 1.5em</p>
+  <p id="rem">Font-size 1.2rem</p>
+  <p id="vw">Width 40vw</p>
+</div>
+
+<h3>Typography</h3>
+<p class="type">Text with underline, italic, shadow and spacing.</p>
+</body>
+</html>

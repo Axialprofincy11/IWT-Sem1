@@ -1,0 +1,31 @@
+
+* { box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #eceff1; padding: 20px; }
+h1 { text-align: center; color: #263238; }
+
+.card { background: #fff; padding: 15px; margin: 15px auto; max-width: 500px; border-radius: 8px; }
+.photo { border-radius: 50%; display: block; }
+.highlight { background: yellow; }
+
+#profile { border: 2px solid #1976d2; }
+
+.card.special { border-left: 6px solid #43a047; }        
+.card h2 { color: #1976d2; }                              
+ul > li { margin: 4px 0; }                                
+h2 + p { font-weight: bold; }                             
+div, h1 { letter-spacing: .5px; }                         
+
+a[target="_blank"] { color: #d81b60; text-decoration: none; }
+input[type="text"] { display: block; margin-top: 8px; padding: 5px; }
+input[disabled] { background: #ddd; }
+
+p { color: gray; }            
+.note { color: blue; }        
+#spec { color: green; }       
+
+li.important { color: orange; }
+#js { color: red; }
+
+.inherit { color: #6a1b9a; font-family: "Courier New", monospace; font-size: 18px; }
+.inherit .no-inherit { color: #000; }
