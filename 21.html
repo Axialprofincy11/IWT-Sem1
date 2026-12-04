@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#343434">
+	<meta name="description" content="Discover campus events, workshops, performances, and student life at Chitkara College.">
+	<title>Campus Events | Chitkara College</title>
+	<style>
+		:root {
+			color-scheme: dark;
+			--ink: #fff;
+			--muted: #d1d1d1;
+			--paper: #1a1a1a;
+			--wash: #242424;
+			--accent: #e31b23;
+			--red: #e31b23;
+			--blue: #ff3b43;
+			--radius: 16px;
+			font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+		}
+		* { box-sizing: border-box; }
+		html { scroll-behavior: smooth; }
+		body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.55; }
+		a { color: inherit; }
+		.wrap { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+		.topbar { background: #343434; color: #fff; border-bottom: 1px solid var(--red); }
+		.nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+		.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 750; letter-spacing: .01em; }
+		.brand-mark { display: grid; width: 34px; aspect-ratio: 1; place-items: center; border-radius: 10px; color: #fff; background: var(--accent); font-weight: 900; }
+		.nav-links { display: flex; align-items: center; gap: 26px; }
+		.nav-links a { color: #fff; text-decoration: none; font-size: .94rem; }
+		.nav-links a:hover, .nav-links a:focus-visible { color: var(--accent); }
+		.hero { overflow: hidden; color: #fff; background: #343434; }
+		.hero-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 42px; padding-block: 62px 76px; }
+		.eyebrow { margin: 0 0 12px; color: var(--accent); font-size: .78rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+		h1 { max-width: 580px; margin: 0; font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.04; letter-spacing: -.045em; }
+		.hero-copy { max-width: 490px; margin: 20px 0 26px; color: #d8d8d8; font-size: 1.08rem; }
+		.button { display: inline-block; padding: 12px 19px; border: 1px solid #fff; border-radius: 8px; color: #fff; background: var(--accent); font: inherit; font-weight: 750; text-decoration: none; }
+		.button:hover { background: #ff3139; }
+		.hero-image { width: 100%; height: auto; display: block; aspect-ratio: 4 / 3; object-fit: cover; border: 2px solid var(--red); border-radius: 22px; background: #1a1a1a; }
+		main { background: var(--wash); padding: 64px 0 76px; }
+		.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 24px; }
+		h2 { margin: 0; font-size: clamp(1.7rem, 3vw, 2.25rem); letter-spacing: -.03em; }
+		.section-heading p { max-width: 470px; margin: 0; color: var(--muted); }
+		.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+		.card { overflow: hidden; min-width: 0; border: 1px solid #333; border-radius: var(--radius); background: var(--paper); box-shadow: 0 5px 22px rgb(227 27 35 / 10%); }
+		.card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #222; }
+		.card-body { padding: 20px; }
+		.date { margin: 0 0 8px; color: var(--blue); font-size: .78rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+		h3 { margin: 0 0 9px; font-size: 1.2rem; }
+		.card-body > p:last-child { margin: 0; color: var(--muted); }
+		.footer { padding: 27px 0; color: #fff; background: #343434; border-top: 1px solid var(--red); font-size: .9rem; }
+		.footer-inner { display: flex; justify-content: space-between; gap: 20px; }
+		.footer p { margin: 0; }
+		:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+		@media (max-width: 760px) {
+			.hero-inner { grid-template-columns: 1fr; gap: 28px; padding-block: 46px 54px; }
+			.hero-image { max-height: 360px; }
+			.section-heading { display: block; }
+			.section-heading p { margin-top: 9px; }
+			.cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+		}
+		@media (max-width: 520px) {
+			.wrap { width: min(100% - 32px, 1120px); }
+			.nav { min-height: 64px; }
+			.nav-links { gap: 14px; }
+			.nav-links a { font-size: .82rem; }
+			.nav-links a:first-child { display: none; }
+			main { padding-block: 46px 54px; }
+			.cards { grid-template-columns: 1fr; gap: 16px; }
+			.footer-inner { display: block; }
+			.footer p + p { margin-top: 5px; }
+		}
+		@media (prefers-reduced-motion: reduce) {
+			html { scroll-behavior: auto; }
+			*, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+		}
+	</style>
+</head>
+<body>
+	<header class="topbar">
+		<nav class="nav wrap" aria-label="Main navigation">
+			<a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">C</span> Chitkara Univerity</a>
+			<div class="nav-links"><a href="#home">Home</a><a href="#events">Events</a><a href="#contact">Contact</a></div>
+		</nav>
+	</header>
+	<section class="hero" id="home" aria-labelledby="hero-title">
+		<div class="hero-inner wrap">
+			<div>
+				<p class="eyebrow">Make this semester count</p>
+				<h1 id="hero-title">Find your next campus moment.</h1>
+				<p class="hero-copy">Meet people, try something new, and make memories. There’s always something happening at Chitkara University.</p>
+				<a class="button" href="#events">Explore upcoming events</a>
+			</div>
+			<img class="hero-image" src="https://www.chitkara.edu.in/blogs/wp-content/uploads/2022/03/CUB4-Top-10-reasons-why-Chitkara-University-is-the-best-University-in-North-India.jpg" width="1000" height="750" alt="Students gathering outdoors on a college campus" fetchpriority="high" decoding="async">
+		</div>
+	</section>
+	<main id="events">
+		<div class="wrap">
+			<div class="section-heading">
+				<h2>Coming up on campus</h2>
+				<p>Save a date, bring a friend, and be part of what makes our community special.</p>
+			</div>
+			<div class="cards">
+				<article class="card">
+					<img src="https://www.chitkara.edu.in/blogs/wp-content/uploads/2022/03/CUB4-Top-10-reasons-why-Chitkara-University-is-the-best-University-in-North-India.jpg" srcset="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&amp;fit=crop&amp;w=400&amp;q=68 400w, https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&amp;fit=crop&amp;w=640&amp;q=70 640w" sizes="(max-width: 520px) 100vw, (max-width: 760px) 50vw, 33vw" width="640" height="400" alt="Crowd enjoying a live music performance" loading="lazy" decoding="async">
+					<div class="card-body"><p class="date">Dec 18 · 7:00 PM</p><h3>Welcome Week Live</h3><p>Kick off the semester with student bands, food trucks, and an open-air dance floor.</p></div>
+				</article>
+				<article class="card">
+					<img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&amp;fit=crop&amp;w=640&amp;q=70" srcset="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&amp;fit=crop&amp;w=400&amp;q=68 400w, https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&amp;fit=crop&amp;w=640&amp;q=70 640w" sizes="(max-width: 520px) 100vw, (max-width: 760px) 50vw, 33vw" width="640" height="400" alt="Students collaborating around a table" loading="lazy" decoding="async">
+					<div class="card-body"><p class="date">Dec 21 · 2:00 PM</p><h3>Ideas in Action Workshop</h3><p>Team up with creative minds and turn a big idea into a practical project.</p></div>
+				</article>
+				<article class="card">
+					<img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&amp;fit=crop&amp;w=640&amp;q=70" srcset="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&amp;fit=crop&amp;w=400&amp;q=68 400w, https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&amp;fit=crop&amp;w=640&amp;q=70 640w" sizes="(max-width: 520px) 100vw, (max-width: 760px) 50vw, 33vw" width="640" height="400" alt="Friends talking together at a campus gathering" loading="lazy" decoding="async">
+					<div class="card-body"><p class="date">Dec 26 · 5:30 PM</p><h3>Courtyard Social</h3><p>Unwind after class with casual games, refreshments, and new friends.</p></div>
+				</article>
+			</div>
+		</div>
+	</main>
+	<footer class="footer" id="contact">
+		<div class="footer-inner wrap"><p>© 2026 Chitkara University</p><p>Questions? <a href="mailto:events@chitkara.hehehe">Contact the events team</a></p></div>
+	</footer>
+</body>
+</html>

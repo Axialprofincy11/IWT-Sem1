@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Discover programs and campus life at Chitkara College.">
+	<title>Chitkara College</title>
+	<style>
+		:root { --navy: #15324b; --green: #18704a; --pale: #f2f7f4; --text: #263238; }
+		* { box-sizing: border-box; }
+		body { margin: 0; color: var(--text); font-family: Arial, Helvetica, sans-serif; line-height: 1.6; }
+		a { color: var(--green); }
+		a:focus-visible { outline: 3px solid #e0a526; outline-offset: 3px; }
+		.site-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding: 1rem max(1.25rem, calc((100% - 1100px) / 2)); background: var(--navy); color: #fff; }
+		.brand { margin: 0; font-size: 1.4rem; }
+		.site-nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+		.site-nav a { color: #fff; text-decoration: none; }
+		.site-nav a:hover { text-decoration: underline; }
+		main { max-width: 1100px; margin: 0 auto; padding: 2rem 1.25rem; }
+		.hero { padding: clamp(2rem, 6vw, 5rem); border-radius: 12px; background: var(--pale); }
+		.hero h2 { margin: 0 0 1rem; color: var(--navy); font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.1; }
+		.button { display: inline-block; margin-top: .75rem; padding: .7rem 1rem; border-radius: 5px; background: var(--green); color: #fff; text-decoration: none; }
+		.button:hover { background: #105638; }
+		section { padding: 2rem 0; scroll-margin-top: 1rem; }
+		section h2 { color: var(--navy); }
+		.programs { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+		.program-card { padding: 1rem; border: 1px solid #d5e0da; border-radius: 8px; }
+		.program-card h3 { margin-top: 0; color: var(--green); }
+		footer { padding: 1.5rem 1.25rem; background: var(--navy); color: #fff; text-align: center; }
+		@media (max-width: 520px) { .site-header { align-items: flex-start; } .site-nav { gap: .5rem 1rem; } }
+	</style>
+</head>
+<body>
+	<header class="site-header">
+		<h1 class="brand">Chitkara College</h1>
+		<nav class="site-nav" aria-label="Main navigation">
+			<a href="#home">Home</a>
+			<a href="#programs">Programs</a>
+			<a href="#about">About</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</header>
+	<main>
+		<section class="hero" id="home" aria-labelledby="welcome-heading">
+			<h2 id="welcome-heading">Explore your potential</h2>
+			<p>Explore a supportive college community where curiosity grows into opportunity.</p>
+			<a class="button" href="#programs">Explore our programs</a>
+		</section>
+		<section id="programs" aria-labelledby="programs-heading">
+			<h2 id="programs-heading">Featured programs</h2>
+			<div class="programs">
+				<article class="program-card"><h3>Structured programming in C</h3><p>Create projects in C lanuguage.</p></article>
+				<article class="program-card"><h3>Introduction to Web Technology</h3><p>Understand the world of Websites.</p></article>
+				<article class="program-card"><h3>Fundamentals of Computer Science</h3><p>Starting with the basiscs, Going to the high level knowledge of Computer Science</p></article>
+			</div>
+		</section>
+		<section id="about" aria-labelledby="about-heading">
+			<h2 id="about-heading">A place to grow</h2>
+			<p>Chitkara College brings students and educators together through engaging learning, campus activities, and community partnerships.</p>
+			<p>Visit <a href="https://www.chitkara.edu.in/" target="_blank" rel="noopener noreferrer">Chitkara University</a> for another perspective on academic life.</p>
+		</section>
+		<section id="contact" aria-labelledby="contact-heading">
+			<h2 id="contact-heading">Get in touch</h2>
+			<p>Questions? Email <a href="mailto:admissions@chitkara.example">admissions@chitkara.example</a>.</p>
+		</section>
+	</main>
+	<footer><p>2026 Chitkara College. All rights reserved.</p></footer>
+</body>
+</html>
